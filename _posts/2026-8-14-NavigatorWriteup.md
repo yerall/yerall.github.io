@@ -1,6 +1,6 @@
 ---
 title: Navigator Writeup - Pentester Mentor Junior (PMJ)
-date: 2026-08-13
+date: 2026-08-14
 categories:
   - Writeup
   - PMJ
