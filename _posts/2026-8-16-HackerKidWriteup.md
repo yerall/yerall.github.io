@@ -1,6 +1,6 @@
 ---
 title: Hacker-Kid Writeup - Pentester Mentor Junior (PMJ)
-date: 2026-8-17
+date: 2026-8-16
 categories:
   - Writeup
   - PMJ
