@@ -11,8 +11,6 @@ tags:
 image: /assets/img/commons/HackerKidWriteup/hackerkid_banner.png
 ---
 
-![hackerkid_banner](/assets/img/commons/HackerKidWriteup/hackerkid_banner.png)
-
 En esta ocasión estaré resolviendo la máquina **Hacker-Kid**, una máquina Linux perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**, con la que se cierra el curso.
 
 El objetivo de este laboratorio es enumerar un sitio web que esconde subdominios y rutas detrás de un parámetro y de varios juegos de pistas, explotar una vulnerabilidad de tipo **XXE (XML External Entity)** en un formulario de registro para filtrar archivos del sistema y credenciales, lograr ejecución remota de comandos sobre una pequeña aplicación en Python, y finalmente escalar privilegios explotando **PwnKit (CVE-2021-4034)**. Como contenido adicional, también documenté una vía alterna de escalada abusando de una **capability** de Linux, la creación de una webshell con Meterpreter, y persistencia mediante **RDP**.
