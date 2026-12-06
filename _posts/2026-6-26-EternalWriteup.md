@@ -6,6 +6,10 @@ tags: [Writeup, Windows, PMJ]
 image: /assets/img/commons/EternalWriteup/eternal_banner.png
 ---
 
+URL: [https://we.tl/t-PNYm1PBwZE](https://we.tl/t-PNYm1PBwZE)
+
+URL2: [https://drive.google.com/file/d/17xtgj9P_ip0oOXdMNfeR-J-auM0N9APw/view?usp=share_link](https://drive.google.com/file/d/17xtgj9P_ip0oOXdMNfeR-J-auM0N9APw/view?usp=share_link)
+
 # Introducción
 
 En esta ocasión estaré resolviendo la máquina **Eternal**, una máquina Windows de dificultad fácil perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**.  
