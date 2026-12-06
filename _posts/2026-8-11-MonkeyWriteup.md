@@ -11,6 +11,10 @@ tags:
 image: /assets/img/commons/MonkeyWriteup/monkey_banner.png
 ---
 
+URL: [https://drive.google.com/file/d/1W6OlgSLGNQI-sSXW4sRFIVgMvy0GCqQA/view?usp=drivesdk](https://drive.google.com/file/d/1W6OlgSLGNQI-sSXW4sRFIVgMvy0GCqQA/view?usp=drivesdk)
+
+URL2: [https://we.tl/t-RyoGIDKsOI](https://we.tl/t-RyoGIDKsOI)
+
 En esta ocasión estaré resolviendo la máquina **Monkey**, una máquina Linux de dificultad **Media** perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**.
 
 El objetivo de este laboratorio es enumerar los servicios expuestos, aprovechar un login FTP anónimo para obtener información sensible, explotar una vulnerabilidad de subida de archivos para lograr ejecución remota de código, y finalmente escalar privilegios hasta convertirme en `root` a través de un cron job mal configurado.
