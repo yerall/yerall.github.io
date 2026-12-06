@@ -11,6 +11,10 @@ tags:
 image: /assets/img/commons/BoltWriteup/bolt_banner.png
 ---
 
+URL: [https://we.tl/t-AoP1Y9yq1w](https://we.tl/t-AoP1Y9yq1w)
+
+URL2: [https://drive.google.com/file/d/1ZzwboBRcAjnDyqvz295hG5bGsNbCCMYT/view?usp=share_link](https://drive.google.com/file/d/1ZzwboBRcAjnDyqvz295hG5bGsNbCCMYT/view?usp=share_link)
+
 En esta ocasión estaré resolviendo la máquina **Bolt**, una máquina Linux de dificultad **Media** perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**.
 
 El objetivo de este laboratorio es enumerar los servicios expuestos, aprovechar un **Local File Inclusion (Path Traversal)** en un CMS llamado **BoltWire** para leer archivos del sistema, montar un recurso **NFS mal configurado** para obtener un backup con credenciales, y finalmente escalar privilegios abusando de un binario permitido por `sudo` sin contraseña.
