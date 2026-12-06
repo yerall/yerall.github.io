@@ -12,6 +12,10 @@ tags:
 image: /assets/img/commons/JenkinsWriteup/jenkins_banner.png
 ---
 
+URL: [https://drive.google.com/file/d/1q6_oCAm40lSpkit9xXhaOHzQYrQMtwzv/view?usp=sharing](https://drive.google.com/file/d/1q6_oCAm40lSpkit9xXhaOHzQYrQMtwzv/view?usp=sharing)
+
+URL2: [https://wetransfer.com/downloads/ba5757db959132732b9106e195126b7120230417170424/1dbf81](https://wetransfer.com/downloads/ba5757db959132732b9106e195126b7120230417170424/1dbf81)
+
 En esta ocasión estaré resolviendo la máquina **Jenkins**, una máquina Windows de dificultad **Media** perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**.
 
 El objetivo de este laboratorio es enumerar los servicios expuestos, identificar y explotar un panel de Jenkins con credenciales débiles para lograr ejecución remota de código a través de su consola de Script, y finalmente escalar privilegios hasta convertirme en `NT AUTHORITY\SYSTEM` abusando de un privilegio de impersonación y, de forma alterna, de un servicio de terceros mal configurado.
