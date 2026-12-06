@@ -11,6 +11,8 @@ tags:
 image: /assets/img/commons/RobotWriteup/robot_banner.png
 ---
 
+URL: [https://drive.google.com/file/d/17aUpHkn3ZuuOGcksA_U7_-Xp4ImOCojx/view?usp=share_link](https://drive.google.com/file/d/17aUpHkn3ZuuOGcksA_U7_-Xp4ImOCojx/view?usp=share_link)
+
 En esta ocasión estaré resolviendo la máquina **Robot**, una máquina Linux perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**, con una temática bastante particular inspirada en el mundo de *fsociety*.
 
 El objetivo de este laboratorio es enumerar un sitio **WordPress**, obtener credenciales válidas mediante un ataque de fuerza bruta, explotar una vulnerabilidad de carga de shells desde el panel de administración para obtener ejecución remota de comandos, craquear un hash encontrado en el sistema para movernos lateralmente hacia otro usuario, y finalmente escalar privilegios abusando de un binario de `nmap` con el bit **SUID** mal configurado.
