@@ -11,6 +11,10 @@ tags:
 image: /assets/img/commons/NavigatorWriteup/navigator_banner.png
 ---
 
+URL: [https://we.tl/t-aFtDaZqZIZ](https://we.tl/t-aFtDaZqZIZ)
+
+URL2: [https://drive.google.com/file/d/1ixM_lrE-Pg14Wu5hwJiWRTHi5Cg8dvjL/view?usp=share_link](https://drive.google.com/file/d/1ixM_lrE-Pg14Wu5hwJiWRTHi5Cg8dvjL/view?usp=share_link)
+
 En esta ocasión estaré resolviendo la máquina **Navigator**, una máquina Linux de dificultad **Media** perteneciente a la certificación **Pentester Mentor Junior (PMJ)** de la academia **Hacker Mentor**.
 
 El objetivo de este laboratorio es enumerar los servicios expuestos (incluyendo un servidor DNS que resulta clave para descubrir un dominio interno), identificar y explotar una vulnerabilidad de **RCE no autenticada** en un CMS llamado **Navigate CMS**, y finalmente escalar privilegios abusando de un binario con permisos mal configurados.
